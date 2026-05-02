@@ -1,0 +1,16 @@
+.idea/
+cmake-build-debug/
+cmake-build-release/
+build/
+
+.DS_Store
+
+*.o
+*.obj
+*.out
+*.exe
+*.a
+*.so
+*.dylib
+
+Cinematch
